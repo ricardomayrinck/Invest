@@ -1,0 +1,12 @@
+{
+  "USD-BRL": {
+    "valor": 5.3093,
+    "data": "2025-12-04T23:38:46.791226",
+    "fonte": "AwesomeAPI"
+  },
+  "EUR-BRL": {
+    "valor": 6.18047,
+    "data": "2025-12-04T23:38:46.853277",
+    "fonte": "AwesomeAPI"
+  }
+}

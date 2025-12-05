@@ -1,0 +1,272 @@
+{
+  "XP Investimentos": {
+    "nome": "XP Investimentos",
+    "versao": "1.0",
+    "data_criacao": "2025-11-27T20:14:29.809793",
+    "ultima_atualizacao": "2025-11-27T20:14:29.809829",
+    "layout": {
+      "tipo": "ticker_esquerda",
+      "ticker_posicao": "esquerda",
+      "valor_posicao": "direita",
+      "moeda_posicao": "mesma_linha"
+    },
+    "identificadores": [
+      "XP INVESTIMENTOS",
+      "BANCO XP",
+      "XP INC"
+    ],
+    "labels_posicao": [
+      "POSIÇÃO",
+      "POSICAO",
+      "POSIGAO"
+    ],
+    "labels_preco": [
+      "PREÇO",
+      "PRECO",
+      "COTAÇÃO",
+      "COTACAO",
+      "PRICE",
+      "UNIT"
+    ],
+    "moedas": {
+      "USD": [
+        "USD",
+        "USS",
+        "US$",
+        "U$",
+        "DÓLAR",
+        "DOLAR"
+      ],
+      "BRL": [
+        "BRL",
+        "R$",
+        "REAL",
+        "REAIS"
+      ],
+      "EUR": [
+        "EUR",
+        "€",
+        "EURO"
+      ]
+    },
+    "ticker_patterns": {
+      "min_chars": 2,
+      "max_chars": 6,
+      "permitir_numeros": true,
+      "tickers_conhecidos": [
+        "LLY",
+        "LMT",
+        "MSFT",
+        "TSM",
+        "ITUB3",
+        "PETR4",
+        "VALE3",
+        "LCA",
+        "LFT"
+      ]
+    },
+    "stop_words": [
+      "ACAO",
+      "ACOES",
+      "INTERNACIONAL",
+      "INVESTIMENTOS",
+      "CARTEIRA"
+    ],
+    "regras": {
+      "preferir_valor_maior": false,
+      "usar_label_posicao": true,
+      "proximidade_maxima_y": 30,
+      "proximidade_maxima_x": 300
+    },
+    "historico_ui": []
+  },
+  "Nomad": {
+    "nome": "Nomad",
+    "versao": "1.0",
+    "data_criacao": "2025-11-27T20:14:29.809850",
+    "ultima_atualizacao": "2025-11-27T20:14:29.809854",
+    "layout": {
+      "tipo": "valor_acima",
+      "ticker_posicao": "abaixo",
+      "valor_posicao": "acima",
+      "moeda_posicao": "mesma_linha"
+    },
+    "identificadores": [
+      "NOMAD",
+      "NOMADE"
+    ],
+    "labels_posicao": [
+      "POSITION",
+      "POSIÇÃO"
+    ],
+    "labels_preco": [
+      "PREÇO",
+      "PRECO",
+      "COTAÇÃO",
+      "COTACAO",
+      "PRICE",
+      "UNIT"
+    ],
+    "moedas": {
+      "USD": [
+        "USD",
+        "USS",
+        "US$",
+        "U$",
+        "DÓLAR",
+        "DOLAR"
+      ],
+      "BRL": [
+        "BRL",
+        "R$",
+        "REAL",
+        "REAIS"
+      ],
+      "EUR": [
+        "EUR",
+        "€",
+        "EURO"
+      ]
+    },
+    "ticker_patterns": {
+      "min_chars": 2,
+      "max_chars": 5,
+      "permitir_numeros": false,
+      "tickers_conhecidos": [
+        "SCHD",
+        "NEM",
+        "SPY",
+        "QQQ",
+        "VTI",
+        "VOO"
+      ]
+    },
+    "stop_words": [
+      "STOCK",
+      "ETF",
+      "SHARES"
+    ],
+    "regras": {
+      "preferir_valor_maior": false,
+      "usar_label_posicao": true,
+      "proximidade_maxima_y": 80,
+      "proximidade_maxima_x": 100
+    },
+    "historico_ui": []
+  },
+  "Banco Inter": {
+    "nome": "Banco Inter",
+    "versao": "1.0",
+    "data_criacao": "2025-11-27T20:14:29.809868",
+    "ultima_atualizacao": "2025-11-27T20:14:29.809871",
+    "layout": {
+      "tipo": "auto",
+      "ticker_posicao": "esquerda",
+      "valor_posicao": "direita",
+      "moeda_posicao": "prefixo"
+    },
+    "identificadores": [
+      "INTER",
+      "BANCO INTER"
+    ],
+    "labels_posicao": [
+      "POSIÇÃO",
+      "POSICAO",
+      "POSIGAO",
+      "POSITION",
+      "VALOR TOTAL"
+    ],
+    "labels_preco": [
+      "PREÇO",
+      "PRECO",
+      "COTAÇÃO",
+      "COTACAO",
+      "PRICE",
+      "UNIT"
+    ],
+    "moedas": {
+      "BRL": [
+        "R$",
+        "BRL"
+      ],
+      "USD": [
+        "US$",
+        "USD"
+      ]
+    },
+    "ticker_patterns": {
+      "min_chars": 2,
+      "max_chars": 6,
+      "permitir_numeros": true,
+      "tickers_conhecidos": []
+    },
+    "stop_words": [],
+    "regras": {
+      "preferir_valor_maior": false,
+      "usar_label_posicao": true,
+      "proximidade_maxima_y": 50,
+      "proximidade_maxima_x": 200
+    },
+    "historico_ui": []
+  },
+  "Auto-detectar": {
+    "nome": "Auto-detectar",
+    "versao": "1.0",
+    "data_criacao": "2025-11-27T20:14:29.809886",
+    "ultima_atualizacao": "2025-11-27T20:14:29.809889",
+    "layout": {
+      "tipo": "auto"
+    },
+    "identificadores": [],
+    "labels_posicao": [
+      "POSIÇÃO",
+      "POSICAO",
+      "POSIGAO",
+      "POSITION",
+      "VALOR TOTAL"
+    ],
+    "labels_preco": [
+      "PREÇO",
+      "PRECO",
+      "COTAÇÃO",
+      "COTACAO",
+      "PRICE",
+      "UNIT"
+    ],
+    "moedas": {
+      "USD": [
+        "USD",
+        "USS",
+        "US$",
+        "U$",
+        "DÓLAR",
+        "DOLAR"
+      ],
+      "BRL": [
+        "BRL",
+        "R$",
+        "REAL",
+        "REAIS"
+      ],
+      "EUR": [
+        "EUR",
+        "€",
+        "EURO"
+      ]
+    },
+    "ticker_patterns": {
+      "min_chars": 2,
+      "max_chars": 6,
+      "permitir_numeros": true,
+      "tickers_conhecidos": []
+    },
+    "stop_words": [],
+    "regras": {
+      "preferir_valor_maior": false,
+      "usar_label_posicao": true,
+      "proximidade_maxima_y": 50,
+      "proximidade_maxima_x": 200
+    },
+    "historico_ui": []
+  }
+}

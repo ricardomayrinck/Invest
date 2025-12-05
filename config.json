@@ -1,0 +1,78 @@
+{
+  "providers": {
+    "ollama": {
+      "enabled": true,
+      "models": [],
+      "host": "http://localhost:11434",
+      "timeout": 30,
+      "retries": 2,
+      "api_key": ""
+    },
+    "openai": {
+      "api_key": "",
+      "endpoint": "https://api.openai.com/v1/chat/completions",
+      "timeout": 10,
+      "cost_per_token": 2e-05,
+      "model": "gpt-4",
+      "temperature": 0.7,
+      "max_tokens": 2000
+    }
+  },
+  "selected_provider": "ollama",
+  "selected_model": "",
+  "prompt_templates": {
+    "vista_geral": "Descreva a vista geral da imagem de forma técnica e pericial.",
+    "danos": "Identifique e descreva detalhadamente os danos visíveis na imagem.",
+    "evidencia": "Analise e descreva as evidências presentes na imagem.",
+    "descricao_local": "Descreva o local e os objetos presentes na imagem de forma objetiva e técnica.",
+    "visao_situacional": "Faça uma análise situacional da imagem, destacando contexto, relações espaciais e possíveis interpretações periciais."
+  },
+  "training_paths": [],
+  "crime_types": [
+    "Homicídio",
+    "Roubo",
+    "Furto",
+    "Tráfico de Drogas",
+    "Lesão Corporal",
+    "Estupro",
+    "Vias de Fato",
+    "Ameaça",
+    "Dano",
+    "Receptação",
+    "Outros"
+  ],
+  "last_template_path": "",
+  "image_settings": {
+    "supported_formats": [
+      ".jpg",
+      ".jpeg",
+      ".png",
+      ".bmp",
+      ".tiff"
+    ],
+    "min_size": [
+      256,
+      256
+    ],
+    "max_size": [
+      4096,
+      4096
+    ]
+  },
+  "cache_settings": {
+    "max_files": 200,
+    "ttl_seconds": 86400
+  },
+  "ui_preferences": {
+    "theme": "light",
+    "layout": "default"
+  },
+  "logging_config": {
+    "level": "INFO",
+    "log_file": "app.log"
+  },
+  "model_timeouts": {},
+  "model_ratings": {},
+  "theme_mode": "light",
+  "progress": {}
+}

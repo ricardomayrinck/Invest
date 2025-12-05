@@ -1,0 +1,104 @@
+{
+  "versao": "1.0",
+  "data_modificacao": "2025-12-04T23:38:42.655210",
+  "moeda_padrao": "USD",
+  "corretoras": {
+    "XP Brasil": [
+      {
+        "ativo": "ITUB3F",
+        "tipo": "Ações",
+        "quantidade": 35.85,
+        "preco_medio": 30.0,
+        "valor_investido": 1075.5,
+        "valor_atual": 1087.35,
+        "moeda": "BRL",
+        "data_aplicacao": "2025-11-23",
+        "observacoes": "Importado da linha 8, seção 2",
+        "historico": [
+          {
+            "mes": "MES_ANTERIOR",
+            "valor_investido": 1013.4,
+            "valor_atual": 1013.4
+          }
+        ],
+        "corretora": "XP Brasil",
+        "preco_mercado": 30.35
+      },
+      {
+        "ativo": "WEGE3",
+        "tipo": "Ações",
+        "quantidade": 11.031345008536709,
+        "preco_medio": 40.70219902038574,
+        "valor_investido": 449.0,
+        "valor_atual": 501.9261978884203,
+        "moeda": "BRL",
+        "data_aplicacao": "04/12/2025",
+        "corretora": "XP Brasil",
+        "historico": [],
+        "preco_mercado": 45.5
+      },
+      {
+        "ativo": "TD 2028",
+        "tipo": "Tesouro Direto",
+        "quantidade": 0.1,
+        "preco_medio": 17896.2,
+        "valor_investido": 1789.62,
+        "valor_atual": 1789.6200000000001,
+        "moeda": "BRL",
+        "data_aplicacao": "04/12/2025",
+        "corretora": "XP Brasil",
+        "historico": [],
+        "preco_mercado": 17896.2
+      },
+      {
+        "ativo": "TD 2031",
+        "tipo": "Tesouro Direto",
+        "quantidade": 0.02,
+        "preco_medio": 17821.16,
+        "valor_investido": 356.04,
+        "valor_atual": 356.42,
+        "moeda": "BRL",
+        "data_aplicacao": "04/12/2025",
+        "corretora": "XP Brasil",
+        "historico": [],
+        "preco_mercado": 17821.16,
+        "preco_atual_mercado": 17821.0
+      }
+    ],
+    "Nômade": [
+      {
+        "ativo": "NEM",
+        "tipo": "Ações",
+        "quantidade": 1.0839397012106804,
+        "preco_medio": 86.49005096435548,
+        "valor_investido": 93.75,
+        "valor_atual": 98.33500969383293,
+        "moeda": "USD",
+        "data_aplicacao": "04/12/2025",
+        "corretora": "Nômade",
+        "historico": [],
+        "preco_mercado": 90.72
+      },
+      {
+        "ativo": "SCHD",
+        "tipo": "ETF",
+        "quantidade": 7.0900323605339555,
+        "preco_medio": 27.043600120544433,
+        "valor_investido": 191.74,
+        "valor_atual": 196.74839800481726,
+        "moeda": "USD",
+        "data_aplicacao": "04/12/2025",
+        "corretora": "Nômade",
+        "historico": [],
+        "preco_mercado": 27.75
+      }
+    ]
+  },
+  "cores": {
+    "XP Investimentos": "#27ae60",
+    "Nu Invest": "#9b59b6",
+    "Interactive Brokers": "#3498db",
+    "XP Brasil": "#e67e22",
+    "Nômade": "#27ae60"
+  }
+}

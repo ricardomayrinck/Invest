@@ -1,0 +1,53 @@
+# Exemplo de importação TXT para Investimentos
+
+# Este arquivo demonstra os 5 formatos suportados
+
+# ============================================================
+# FORMATO 1: CSV (Separado por Vírgulas)
+# ============================================================
+Corretora A, VALE3, 5000
+Corretora A, PETR4, 3000
+Corretora B, AAPL, 2500
+
+# ============================================================
+# FORMATO 2: Pipe-Separated
+# ============================================================
+Corretora C | ITUB4 | 4000
+Corretora C | BBAS3 | 2000
+
+# ============================================================
+# FORMATO 3: Linguagem Natural (Hífen e Dois-Pontos)
+# ============================================================
+Corretora D - GOOGL: 1500
+Corretora D - MSFT: 3000
+
+# ============================================================
+# FORMATO 4: Ticker First (Símbolo @)
+# ============================================================
+SELIC 2025 @ Corretora E: 10000
+IPCA 2030 @ Corretora E: 5000
+
+# ============================================================
+# FORMATO 5: Equals-Separated
+# ============================================================
+Corretora F: BTC = 2000
+Corretora F: ETH = 1000
+
+# ============================================================
+# Formatos de Valor Suportados
+# ============================================================
+# 5000          - Simples
+# 5.000,00      - Brasileiro (ponto para milhares, vírgula para decimal)
+# 5,000.00      - Americano (vírgula para milhares, ponto para decimal)
+# R$ 5.000      - Com símbolo de moeda
+# US$ 1.000     - Com símbolo de moeda
+
+# ============================================================
+# Exemplos Completos
+# ============================================================
+XP Investimentos, VALE3, 5.000,00
+XP Investimentos, PETR4, R$ 3000
+BTG Pactual | AAPL | 2,500.00
+Corretora Bradesco - ITUB4: 4000
+BBAS3 @ Corretora Santander: 6000
+Corretora Itau: SELIC 2025 = 10000

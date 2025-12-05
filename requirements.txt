@@ -1,0 +1,26 @@
+# Core GUI
+tk>=0.0.1
+
+# Data & Analysis
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Market Data
+yfinance>=0.2.32
+brfinance>=0.1.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# Technical Analysis
+ta-lib>=0.4.28
+ta>=0.11.0
+
+# API Clients
+finnhub-python>=1.3.10
+
+# Utilities
+python-dotenv>=1.0.0
+lxml>=4.9.0
+
+# Optional: AI/ML
+# requests-oauthlib>=1.3.0

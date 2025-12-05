@@ -1,0 +1,118 @@
+{
+  "versao": "1.0",
+  "data_modificacao": "2025-11-23T00:00:00",
+  "moeda_padrao": "BRL",
+  "corretoras": {
+    "XP Investimentos": [
+      {
+        "ativo": "PETR4",
+        "tipo": "Ações",
+        "quantidade": 100,
+        "preco_medio": 38.50,
+        "valor_investido": 3850.00,
+        "valor_atual": 4200.00,
+        "moeda": "BRL",
+        "data_aplicacao": "2025-01-15",
+        "observacoes": "Petrobras PN"
+      },
+      {
+        "ativo": "VALE3",
+        "tipo": "Ações",
+        "quantidade": 50,
+        "preco_medio": 65.20,
+        "valor_investido": 3260.00,
+        "valor_atual": 3400.00,
+        "moeda": "BRL",
+        "data_aplicacao": "2025-02-10"
+      },
+      {
+        "ativo": "KNRI11",
+        "tipo": "FII",
+        "quantidade": 80,
+        "preco_medio": 95.00,
+        "valor_investido": 7600.00,
+        "valor_atual": 7800.00,
+        "moeda": "BRL",
+        "data_aplicacao": "2025-03-05",
+        "observacoes": "FII Kinea Renda Imobiliária"
+      },
+      {
+        "ativo": "Tesouro Selic 2029",
+        "tipo": "Tesouro Direto",
+        "quantidade": 1,
+        "preco_medio": 10000.00,
+        "valor_investido": 10000.00,
+        "valor_atual": 10580.00,
+        "moeda": "BRL",
+        "data_aplicacao": "2024-11-15",
+        "taxa": 13.65,
+        "observacoes": "Vencimento: 01/03/2029"
+      }
+    ],
+    "Nu Invest": [
+      {
+        "ativo": "IVVB11",
+        "tipo": "ETF",
+        "quantidade": 30,
+        "preco_medio": 285.00,
+        "valor_investido": 8550.00,
+        "valor_atual": 8700.00,
+        "moeda": "BRL",
+        "data_aplicacao": "2025-04-20",
+        "observacoes": "ETF S&P 500"
+      },
+      {
+        "ativo": "CDB Nubank 120% CDI",
+        "tipo": "CDB",
+        "quantidade": 1,
+        "preco_medio": 15000.00,
+        "valor_investido": 15000.00,
+        "valor_atual": 15675.00,
+        "moeda": "BRL",
+        "data_aplicacao": "2025-01-10",
+        "taxa": 120.0,
+        "observacoes": "Liquidez diária"
+      }
+    ],
+    "Interactive Brokers": [
+      {
+        "ativo": "AAPL",
+        "tipo": "Ações",
+        "quantidade": 15,
+        "preco_medio": 185.50,
+        "valor_investido": 2782.50,
+        "valor_atual": 3000.00,
+        "moeda": "USD",
+        "data_aplicacao": "2025-05-12",
+        "observacoes": "Apple Inc."
+      },
+      {
+        "ativo": "MSFT",
+        "tipo": "Ações",
+        "quantidade": 10,
+        "preco_medio": 420.00,
+        "valor_investido": 4200.00,
+        "valor_atual": 4350.00,
+        "moeda": "USD",
+        "data_aplicacao": "2025-06-08",
+        "observacoes": "Microsoft Corp."
+      },
+      {
+        "ativo": "VTI",
+        "tipo": "ETF",
+        "quantidade": 25,
+        "preco_medio": 245.00,
+        "valor_investido": 6125.00,
+        "valor_atual": 6500.00,
+        "moeda": "USD",
+        "data_aplicacao": "2025-03-25",
+        "observacoes": "Vanguard Total Stock Market"
+      }
+    ]
+  },
+  "cores": {
+    "XP Investimentos": "#27ae60",
+    "Nu Invest": "#9b59b6",
+    "Interactive Brokers": "#3498db"
+  }
+}
